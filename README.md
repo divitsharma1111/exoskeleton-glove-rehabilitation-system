@@ -16,13 +16,13 @@ ESP32 (Sensors + Servos)
 
 ## Features
 
-### 🎯 3 Control Modes
+###  3 Control Modes:-
 
 1. **Manual Control** — Sliders to move each finger independently
 2. **Auto-Rehab** — Pre-defined slow flexion/extension cycles (configurable)
 3. **Bio-Feedback** — Glove responds to patient's motion detected by MPU6050
 
-### 📊 Real-Time Monitoring
+### Real-Time Monitoring:-
 
 - **Finger Extension Angles** — Visual gauges for each finger (0-180°)
 - **Tremor Score** — Calculated from MPU6050 gyroscope (Hz)
@@ -33,7 +33,7 @@ ESP32 (Sensors + Servos)
 
 ---
 
-## Hardware Components
+## Hardware Components:-
 
 | Component | Purpose | Pin | Protocol |
 |-----------|---------|-----|----------|
@@ -164,7 +164,7 @@ Each Servo:
   YELLOW (PWM) → GPIO 12, 13, 14, 15, 25 (one per servo)
 ```
 
-⚠️ **IMPORTANT**: Servo motors draw significant current. Use a **separate 5V power supply** (2A+) and connect GND to ESP32 GND.
+Use a **separate 5V power supply** (2A+) and connect GND to ESP32 GND.
 
 ---
 
